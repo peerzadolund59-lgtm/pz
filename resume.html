@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resume | Peerzado Lund</title>
+<meta name="description" content="View and download the resume of Peerzado Lund.">
+<meta name="theme-color" content="#0a1020">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav" id="top">
+  <a class="brand" href="index.html" aria-label="Peerzado Lund home"><span class="brand-mark">PL</span><span>Peerzado Lund</span></a>
+  <nav id="menu" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="skills.html">Skills</a><a href="projects.html">Projects</a><a href="certificates.html">Certificates</a><a href="resume.html" class="active">Resume</a><a href="contact.html">Contact</a></nav>
+  <div class="nav-actions">
+    <button id="themeBtn" class="icon-btn" aria-label="Switch day or night mode"><svg class="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></button>
+    <button id="burger" class="icon-btn burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<main>
+
+<section class="page-head"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> / Resume</p><h1>My <em style='font-style:normal;color:var(--accent)'>resume</em></h1><p class="sub" style="margin:10px 0 0">View it here or download the PDF.</p></div></section>
+<section><div class="wrap">
+  <div class="btns" style="margin:0 0 24px">
+    <a class="btn primary" href="cv/Peerzado_Lund_CV.pdf" download="Peerzado_Lund_Resume.pdf"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>Download PDF</a>
+    <a class="btn ghost" href="cv/Peerzado_Lund_CV.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Open in new tab</a>
+  </div>
+  <div class="viewer reveal">
+    <iframe id="cvFrame" src="cv/Peerzado_Lund_CV.pdf" title="Peerzado Lund resume PDF"></iframe>
+    <div class="fb" id="cvFallback" style="display:none">
+      <h3>Preview not supported on this device</h3>
+      <p>Please open or download the resume instead.</p>
+      <div class="btns" style="justify-content:center"><a class="btn primary" href="cv/Peerzado_Lund_CV.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Open resume</a><a class="btn ghost" href="cv/Peerzado_Lund_CV.pdf" download><svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>Download</a></div>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <p>&copy; <span id="yr">2026</span> Peerzado Lund. BSIT, University of Sindh, Jamshoro.</p>
+    <nav aria-label="Footer"><a href="index.html">Home</a><a href="mailto:peerzadolund59@gmail.com">Email</a><a href="cv/Peerzado_Lund_CV.pdf" download>Download CV</a></nav>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

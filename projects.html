@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Peerzado Lund</title>
+<meta name="description" content="Projects by Peerzado Lund: portfolio website, network labs and web projects.">
+<meta name="theme-color" content="#0a1020">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav" id="top">
+  <a class="brand" href="index.html" aria-label="Peerzado Lund home"><span class="brand-mark">PL</span><span>Peerzado Lund</span></a>
+  <nav id="menu" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="skills.html">Skills</a><a href="projects.html" class="active">Projects</a><a href="certificates.html">Certificates</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a></nav>
+  <div class="nav-actions">
+    <button id="themeBtn" class="icon-btn" aria-label="Switch day or night mode"><svg class="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></button>
+    <button id="burger" class="icon-btn burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<main>
+
+<section class="page-head"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> / Projects</p><h1>My <em style='font-style:normal;color:var(--accent)'>projects</em></h1><p class="sub" style="margin:10px 0 0">Websites and network labs I have built while learning.</p></div></section>
+<section><div class="wrap">
+  <div class="grid3">
+    <article class="card project reveal"><div class="thumb">&lt;/&gt;</div>
+      <h3>This portfolio website</h3>
+      <p><b>Problem:</b> I needed one place to show my skills, resume and certificates.<br><b>Solution:</b> A responsive multi-page site with day and night mode and a certificate slider, deployed from GitHub to Vercel.</p>
+      <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Vercel</li></ul>
+      <a class="link" href="https://my-portfolio-cyan-eta-15.vercel.app/" target="_blank" rel="noopener">Live site &rarr;</a></article>
+    <article class="card project reveal"><div class="thumb t2">LAN</div>
+      <h3>Network lab: Small office LAN</h3>
+      <p><b>Problem:</b> Devices in different departments needed to communicate while staying separated.<br><b>Solution:</b> Built a small office network in Cisco Packet Tracer with VLANs, inter-VLAN routing and DHCP, then tested connectivity.</p>
+      <ul class="chips"><li>Packet Tracer</li><li>VLANs</li><li>DHCP</li><li>CCNA</li></ul>
+      <a class="link" href="contact.html">Ask for the lab file &rarr;</a></article>
+    <article class="card project reveal"><div class="thumb t3">UI</div>
+      <h3>Responsive web page practice</h3>
+      <p><b>Problem:</b> Pages broke on small phone screens.<br><b>Solution:</b> Rebuilt layouts mobile-first with Flexbox, Grid and media queries, as learned in my Aptech HTML5 course.</p>
+      <ul class="chips"><li>HTML5</li><li>CSS3</li><li>Responsive</li></ul>
+      <a class="link" href="certificates.html">See the course &rarr;</a></article>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="card case reveal">
+    <h3>Case study: this portfolio</h3>
+    <dl>
+      <dt>My role</dt><dd>Planned, designed and coded the whole site myself.</dd>
+      <dt>Process</dt><dd>Collected my real details, chose colours, built the layout for mobile first, then tested on desktop.</dd>
+      <dt>Challenges</dt><dd>Making the layout work on every screen size, building a certificate slider and a working day and night theme.</dd>
+      <dt>Outcome</dt><dd>A live website deployed on Vercel and connected to GitHub, with my resume available to view and download.</dd>
+    </dl>
+  </div>
+</div></section>
+<section class="cta"><div class="wrap narrow reveal"><h2>Want to work <em>together?</em></h2><p>I am open to learning opportunities, internships and project work.</p><div class="btns"><a class="btn primary" href="contact.html">Contact me</a><a class="btn ghost" href="cv/Peerzado_Lund_CV.pdf" download><svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>Download CV</a></div></div></section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <p>&copy; <span id="yr">2026</span> Peerzado Lund. BSIT, University of Sindh, Jamshoro.</p>
+    <nav aria-label="Footer"><a href="index.html">Home</a><a href="mailto:peerzadolund59@gmail.com">Email</a><a href="cv/Peerzado_Lund_CV.pdf" download>Download CV</a></nav>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
